@@ -1,0 +1,16 @@
+{
+  "name": "Soldatstorm",
+  "short_name": "Soldatstorm",
+  "description": "Samle hæren og knus fienden – 20 baner med bosser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0c0606",
+  "theme_color": "#5a0a0a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
